@@ -8,8 +8,8 @@
 5 - konj<br>
 
 ### Crni
-6 - kralj<br>
-7 - kraljica<br>
-8 - top<br>
-9 - lovac<br>
-10 - konj<br>
+11 - kralj<br>
+12 - kraljica<br>
+13 - top<br>
+14 - lovac<br>
+15 - konj<br>
