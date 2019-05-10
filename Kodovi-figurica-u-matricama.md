@@ -1,15 +1,15 @@
 **0 - prazno polje**
 
 ### Beli
-1 - kralj
-2 - kraljica
-3 - top
-4 - lovac
-5 - konj
+1 - kralj<br>
+2 - kraljica<br>
+3 - top<br>
+4 - lovac<br>
+5 - konj<br>
 
 ### Crni
-6 - kralj
-7 - kraljica
-8 - top
-9 - lovac
-10 - konj
+6 - kralj<br>
+7 - kraljica<br>
+8 - top<br>
+9 - lovac<br>
+10 - konj<br>
